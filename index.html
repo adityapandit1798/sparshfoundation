@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>स्पर्श होप अँड वेलनेस फाउंडेशन</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Lora:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600&family=Red+Hat+Mono:wght@400;500&family=Tiro+Devanagari+Marathi&display=swap" rel="stylesheet">
+<style>
+/* Light editorial theme only. The same palette holds in every color mode. */
+:root{--bg:#FAF8F5;--surface:#F4F1EC;--ink:#1E2421;--muted:#545C57;--sage:#2C4C3B;--sage-deep:#1F362A;--line:#D5D2CA;--cta:#B85D3B;--cta-hover:#A2502F;--white:#FFFFFF;color-scheme:light}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#FAF8F5;--surface:#F4F1EC;--ink:#1E2421;--muted:#545C57;--sage:#2C4C3B;--sage-deep:#1F362A;--line:#D5D2CA;--cta:#B85D3B;--cta-hover:#A2502F;--white:#FFFFFF}}
+:root[data-theme="dark"]{--bg:#FAF8F5;--surface:#F4F1EC;--ink:#1E2421;--muted:#545C57;--sage:#2C4C3B;--sage-deep:#1F362A;--line:#D5D2CA;--cta:#B85D3B;--cta-hover:#A2502F;--white:#FFFFFF}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans Devanagari",system-ui,sans-serif;line-height:1.75;font-size:17px}
+h1,h2,h3,.head{font-family:"Tiro Devanagari Marathi",Georgia,serif;font-weight:400;line-height:1.35}
+body:has(#l-en:checked){font-family:"DM Sans",system-ui,sans-serif}
+body:has(#l-en:checked) :is(h1,h2,h3,.head){font-family:"Lora",Georgia,serif;font-weight:500;line-height:1.3}
+.tel{font-family:"Red Hat Mono",ui-monospace,monospace;font-variant-numeric:tabular-nums;letter-spacing:.01em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+a{color:var(--sage)}
+.sr{position:absolute;opacity:0;pointer-events:none;width:1px;height:1px}
+/* language: Marathi first, works without scripts */
+body [lang="en"]{display:none}
+body:has(#l-en:checked) [lang="mr"]{display:none}
+body:has(#l-en:checked) [lang="en"]{display:revert}
+.lang{display:inline-flex;border:1px solid rgba(255,255,255,.35);border-radius:6px;overflow:hidden;font-size:13px}
+.lang label{padding:2px 10px;cursor:pointer;color:#DDE5DF}
+body:has(#l-mr:checked) .lang label[for="l-mr"],body:has(#l-en:checked) .lang label[for="l-en"]{background:var(--white);color:var(--sage)}
+.util{background:var(--sage);color:var(--white);font-size:13.5px}
+.util a{color:var(--white);text-decoration:none}
+.util a:hover{text-decoration:underline}
+.util .sep{opacity:.4}
+.nav{display:flex;gap:26px;align-items:center}
+.nav a{color:var(--ink);text-decoration:none;font-size:15.5px}
+.nav a:hover{color:var(--sage);text-decoration:underline;text-underline-offset:5px}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;padding:12px 20px;border-radius:6px;font-weight:600;font-size:16px;border:1px solid transparent;cursor:pointer;font-family:inherit;line-height:1.4}
+.btn-cta{background:var(--cta);color:var(--white)}
+.btn-cta:hover{background:var(--cta-hover)}
+.btn-sage{background:var(--sage);color:var(--white)}
+.btn-sage:hover{background:var(--sage-deep)}
+.btn-line{border-color:var(--sage);color:var(--sage);background:transparent}
+.burger{display:none;width:42px;height:42px;border:1px solid var(--line);border-radius:6px;align-items:center;justify-content:center;cursor:pointer}
+.drawer{display:none}
+@media (max-width:900px){
+  .nav,.head-cta{display:none}
+  .burger{display:inline-flex}
+  body:has(#nav-open:checked) .drawer{display:block}
+}
+.drawer a{display:block;padding:13px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:17px}
+.mark{display:inline-flex;width:54px;height:54px;border-radius:6px;background:#FAF8F5;align-items:center;justify-content:center;overflow:hidden;flex:none}
+.mark img{width:100%;height:100%;object-fit:contain}
+.mark img+span{display:none}
+.hero{display:grid;gap:44px;grid-template-columns:1.05fr .95fr;align-items:center}
+@media (max-width:820px){.hero{grid-template-columns:1fr;gap:32px}.util-wa,.util .sep.s2{display:none}}
+</style>
+</head>
+<body>
+<input class="sr" type="radio" name="lang" id="l-mr" value="mr" checked aria-label="मराठी">
+<input class="sr" type="radio" name="lang" id="l-en" value="en" aria-label="English">
+<input class="sr" type="checkbox" id="nav-open" aria-label="Menu">
+<header>
+  <div class="util">
+    <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;padding-top:7px;padding-bottom:7px">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+        <span><span lang="mr">२४/७ गोपनीय मदत केंद्र</span><span lang="en">24/7 confidential helpline</span></span>
+        <span class="sep">|</span>
+        <a class="tel" href="tel:+918983371213">+91 89833 71213</a>
+        <span class="sep s2">|</span>
+        <a class="util-wa wa-link" href="https://wa.me/918983371213" target="_blank" rel="noopener" style="opacity:.85"><span lang="mr">WhatsApp वर बोला</span><span lang="en">Chat on WhatsApp</span></a>
+      </div>
+      <div class="lang" role="group" aria-label="भाषा / Language"><label for="l-mr">मराठी</label><label for="l-en">English</label></div>
+    </div>
+  </div>
+  <div style="border-bottom:1px solid var(--line);background:var(--bg)">
+    <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px">
+      <a href="#top" style="display:flex;align-items:center;gap:12px;text-decoration:none">
+        <span class="mark"><img src="logo-mark.png" alt="" onerror="this.remove()"><span aria-hidden="true" style="width:16px;height:16px;border-radius:50%;background:var(--sage)"></span></span>
+        <span style="line-height:1.25">
+          <span class="head" style="display:block;font-size:19px;color:var(--sage)"><span lang="mr">स्पर्श होप अँड वेलनेस फाउंडेशन</span><span lang="en">Sparsh Health and Wellness Foundation</span></span>
+          <span style="display:block;font-size:12.5px;color:var(--muted)"><span lang="mr">व्यसनमुक्ती व पुनर्वसन केंद्र · वाल्हेकरवाडी, पुणे</span><span lang="en">De-addiction &amp; rehabilitation · Walhekarwadi, Pune</span></span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#approach"><span lang="mr">आमची पद्धत</span><span lang="en">Our approach</span></a>
+        <a href="#programs"><span lang="mr">उपचार कार्यक्रम</span><span lang="en">Programmes</span></a>
+        <a href="#team"><span lang="mr">आमची टीम</span><span lang="en">Our team</span></a>
+        <a href="#faq"><span lang="mr">प्रश्न</span><span lang="en">FAQ</span></a>
+        <a href="#contact"><span lang="mr">संपर्क</span><span lang="en">Contact</span></a>
+      </nav>
+      <a class="btn btn-sage head-cta" href="#inquiry"><span lang="mr">आमच्याशी बोला</span><span lang="en">Talk to us</span></a>
+      <label class="burger" for="nav-open" aria-label="मेनू / Menu"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#2C4C3B" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></label>
+    </div>
+    <div class="drawer wrap" style="padding-bottom:16px">
+      <a href="#approach"><span lang="mr">आमची पद्धत</span><span lang="en">Our approach</span></a>
+      <a href="#programs"><span lang="mr">उपचार कार्यक्रम</span><span lang="en">Programmes</span></a>
+      <a href="#team"><span lang="mr">आमची टीम</span><span lang="en">Our team</span></a>
+      <a href="#faq"><span lang="mr">प्रश्न</span><span lang="en">FAQ</span></a>
+      <a href="#contact"><span lang="mr">संपर्क</span><span lang="en">Contact</span></a>
+      <a class="btn btn-sage" href="#inquiry" style="margin-top:14px;justify-content:center;color:#FFFFFF;border-bottom:0"><span lang="mr">आमच्याशी बोला</span><span lang="en">Talk to us</span></a>
+    </div>
+  </div>
+  <div class="wrap hero" id="top" style="padding-top:56px;padding-bottom:64px">
+    <div>
+      <p style="margin:0 0 14px;font-size:13px;letter-spacing:.1em;color:var(--sage)">Healing Minds • Overcoming Addiction • Transforming Lives</p>
+      <h1 style="margin:0;font-size:clamp(34px,6.2vw,56px);color:var(--sage)">
+        <span lang="mr">पुन्हा उभं राहण्यासाठी, एक शांत आणि सुरक्षित जागा.</span>
+        <span lang="en">A calm, safe place to find your footing again.</span>
+      </h1>
+      <p style="margin:22px 0 0;max-width:34em;font-size:18px;color:var(--muted)">
+        <span lang="mr">वाल्हेकरवाडी, पुणे येथील आमच्या निवासी केंद्रात व्यसनमुक्ती आणि मानसिक स्वास्थ्यासाठी तज्ज्ञ उपचार दिले जातात. प्रत्येक व्यक्तीला तिच्या गतीने, कुटुंबासोबत आणि कोणताही निवाडा न करता साथ दिली जाते.</span>
+        <span lang="en">Our residential centre in Walhekarwadi, Pune offers expert care for addiction recovery and mental health. We walk alongside each person at their own pace, with their family, and without judgement.</span>
+      </p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:30px">
+        <a class="btn btn-cta" href="#inquiry"><span lang="mr">गोपनीय कॉलची वेळ निश्चित करा</span><span lang="en">Schedule a confidential call</span></a>
+        <a class="btn btn-line wa-link" href="https://wa.me/918983371213" target="_blank" rel="noopener"><span lang="mr">WhatsApp वर बोला</span><span lang="en">Chat on WhatsApp</span></a>
+      </div>
+    </div>
+    <figure style="margin:0">
+      <div style="position:relative;aspect-ratio:4/5;border-radius:6px;overflow:hidden;background:var(--surface);border:1px solid var(--line)">
+        <img src="hero.jpg" alt="केंद्रातील उजेडाचे शांत अंगण / The centre's calm, sunlit courtyard" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1" onerror="this.remove()">
+        <span style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;color:var(--muted);font-size:14px"><span lang="mr">[केंद्राच्या उजेडाच्या अंगणाचा फोटो: hero.jpg]</span><span lang="en">[Sunlit courtyard photo: hero.jpg]</span></span>
+      </div>
+    </figure>
+  </div>
+</header>
+
+<style>
+.trust{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--surface)}
+.trust>div{padding:20px 18px}
+.trust>div+div{border-left:1px solid var(--line)}
+.trust b{display:block;font-weight:600;color:var(--sage);font-size:16.5px}
+.trust span.s{display:block;font-size:14px;color:var(--muted)}
+@media (max-width:760px){.trust{grid-template-columns:1fr 1fr}.trust>div:nth-child(3){border-left:0}.trust>div:nth-child(n+3){border-top:1px solid var(--line)}}
+</style>
+<section aria-label="Trust" style="background:var(--surface)">
+  <div class="wrap" style="padding:0">
+    <div class="trust">
+      <div><b><span lang="mr">स्थापना २०२६</span><span lang="en">Founded 2026</span></b><span class="s"><span lang="mr">नवे, आधुनिक केंद्र</span><span lang="en">A new, modern centre</span></span></div>
+      <div><b><span lang="mr">तज्ज्ञ वैद्यकीय पथक</span><span lang="en">Expert medical team</span></b><span class="s"><span lang="mr">डॉक्टर, थेरपिस्ट व समुपदेशक</span><span lang="en">Doctors, therapists and counsellors</span></span></div>
+      <div><b><span lang="mr">खाजगी निवासी संकुल</span><span lang="en">Private residential campus</span></b><span class="s"><span lang="mr">वाल्हेकरवाडी, पुणे</span><span lang="en">Walhekarwadi, Pune</span></span></div>
+      <div><b><span lang="mr">१००% गोपनीयता</span><span lang="en">100% confidentiality</span></b><span class="s"><span lang="mr">तुमची माहिती सुरक्षित</span><span lang="en">Your details stay private</span></span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.sec{padding:72px 0}
+.sec+.sec{border-top:1px solid var(--line)}
+.kicker{margin:0 0 10px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--cta);font-weight:600}
+.h2{margin:0 0 16px;font-size:clamp(26px,4.2vw,38px);color:var(--sage)}
+.lead{margin:0;max-width:40em;color:var(--muted)}
+section[id],#inquiry{scroll-margin-top:16px}
+</style>
+<section class="sec" id="approach">
+  <div class="wrap" style="display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));align-items:start">
+    <div>
+      <p class="kicker"><span lang="mr">आमची पद्धत</span><span lang="en">Our approach</span></p>
+      <h2 class="h2"><span lang="mr">उपचार म्हणजे फक्त औषध नव्हे, तर नात्यांची पुन्हा जोडणी.</span><span lang="en">Healing is more than treatment. It is reconnecting with life.</span></h2>
+    </div>
+    <div>
+      <p class="lead" style="margin-bottom:14px"><span lang="mr">वैद्यकीय उपचार, समुपदेशन, शिस्तबद्ध दिनक्रम आणि कुटुंबाचा सहभाग, या चारही गोष्टी एकत्र आल्यावरच बदल टिकतो. म्हणूनच प्रत्येक व्यक्तीसाठी वेगळी उपचार योजना आखली जाते.</span><span lang="en">Lasting change comes when medical care, counselling, a steady daily routine and family involvement work together. That is why every person gets a plan of their own.</span></p>
+      <blockquote style="margin:0;border-left:2px solid var(--cta);padding-left:18px;color:var(--sage)" class="head"><span lang="mr">“मदत मागणं ही दुर्बलता नाही. तो पहिला धाडसी स्पर्श आहे.”</span><span lang="en">“Asking for help is not weakness. It is the first brave touch.”</span></blockquote>
+    </div>
+  </div>
+</section>
+
+<style>
+.grid2{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);margin-top:30px}
+.grid2>div{padding:28px 28px 28px 0;border-bottom:1px solid var(--line)}
+.grid2>div:nth-child(even){padding-left:28px;padding-right:0;border-left:1px solid var(--line)}
+@media (max-width:700px){.grid2{grid-template-columns:1fr}.grid2>div,.grid2>div:nth-child(even){padding:24px 0;border-left:0}}
+.pimg{aspect-ratio:16/10;border-radius:6px;overflow:hidden;border:1px solid var(--line);margin-bottom:16px;background:#EDE8DF}
+.pimg img{width:100%;height:100%;object-fit:cover;display:block}
+.grid2 h3{margin:0 0 8px;font-size:23px;color:var(--ink)}
+.grid2 p{margin:0 0 12px;color:var(--muted);font-size:16px}
+.prog-link{font-weight:600;color:var(--cta);text-decoration:none;font-size:15.5px}
+.prog-link:hover{text-decoration:underline}
+</style>
+<section class="sec" id="programs" style="background:var(--surface)">
+  <div class="wrap">
+    <p class="kicker"><span lang="mr">उपचार कार्यक्रम</span><span lang="en">Programmes</span></p>
+    <h2 class="h2"><span lang="mr">प्रत्येक टप्प्यासाठी योग्य साथ</span><span lang="en">The right support at every stage</span></h2>
+    <div class="grid2">
+      <div><div class="pimg"><img src="program-1.jpg" alt="" loading="lazy"></div><h3><span lang="mr">व्यसनमुक्ती आणि डिटॉक्स</span><span lang="en">De-addiction &amp; detox</span></h3><p><span lang="mr">दारू, अमली पदार्थ व इतर व्यसनांसाठी डॉक्टरांच्या देखरेखीखाली सुरक्षित डिटॉक्स आणि पुढील उपचार.</span><span lang="en">Medically supervised detox and ongoing treatment for alcohol, drugs and other addictions.</span></p><a class="prog-link" href="#inquiry" data-program="detox"><span lang="mr">या कार्यक्रमाबद्दल विचारा →</span><span lang="en">Ask about this programme →</span></a></div>
+      <div><div class="pimg"><img src="program-2.jpg" alt="" loading="lazy"></div><h3><span lang="mr">मानसिक स्वास्थ्य आणि थेरपी</span><span lang="en">Mental health &amp; therapy</span></h3><p><span lang="mr">नैराश्य, चिंता व इतर मानसिक आरोग्य समस्यांसाठी मानसोपचार आणि वैयक्तिक थेरपी.</span><span lang="en">Psychiatric care and individual therapy for depression, anxiety and other concerns.</span></p><a class="prog-link" href="#inquiry" data-program="mental"><span lang="mr">या कार्यक्रमाबद्दल विचारा →</span><span lang="en">Ask about this programme →</span></a></div>
+      <div><div class="pimg"><img src="program-3.jpg" alt="" loading="lazy"></div><h3><span lang="mr">निवासी पुनर्वसन</span><span lang="en">Residential rehabilitation</span></h3><p><span lang="mr">शांत, सुरक्षित संकुलात दिनक्रम, पौष्टिक आहार, योग व गट सत्रे.</span><span lang="en">A steady routine, nourishing meals, yoga and group sessions on a quiet, safe campus.</span></p><a class="prog-link" href="#inquiry" data-program="residential"><span lang="mr">या कार्यक्रमाबद्दल विचारा →</span><span lang="en">Ask about this programme →</span></a></div>
+      <div><div class="pimg"><img src="program-4.jpg" alt="" loading="lazy"></div><h3><span lang="mr">कौटुंबिक समुपदेशन</span><span lang="en">Family counselling</span></h3><p><span lang="mr">कुटुंबासाठी मार्गदर्शन सत्रे, कारण बरे होणे एकत्र घडते.</span><span lang="en">Guidance sessions for families, because recovery happens together.</span></p><a class="prog-link" href="#inquiry" data-program="family"><span lang="mr">या कार्यक्रमाबद्दल विचारा →</span><span lang="en">Ask about this programme →</span></a></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.steps{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line)}
+.steps li{padding:22px 20px 0 0;position:relative}
+.steps li+li{padding-left:20px;border-left:1px solid var(--line)}
+.steps .n{display:inline-flex;width:34px;height:34px;border-radius:50%;border:1px solid var(--sage);color:var(--sage);align-items:center;justify-content:center;font-size:15px;margin-bottom:12px}
+.steps h3{margin:0 0 6px;font-size:20px;color:var(--ink)}
+.steps p{margin:0;color:var(--muted);font-size:15.5px}
+@media (max-width:820px){.steps{grid-template-columns:1fr}.steps li,.steps li+li{padding:20px 0;border-left:0}.steps li+li{border-top:1px solid var(--line)}}
+</style>
+<section class="sec" id="admission">
+  <div class="wrap">
+    <p class="kicker"><span lang="mr">प्रवेश प्रक्रिया</span><span lang="en">Admission</span></p>
+    <h2 class="h2"><span lang="mr">चार सोप्या टप्प्यांत प्रवेश</span><span lang="en">Admission in four simple steps</span></h2>
+    <ol class="steps">
+      <li><span class="n"><span lang="mr">१</span><span lang="en">1</span></span><h3><span lang="mr">गोपनीय चर्चा</span><span lang="en">Confidential conversation</span></h3><p><span lang="mr">फोन किंवा WhatsApp वर तुमची परिस्थिती समजून घेतो.</span><span lang="en">We listen to your situation by phone or WhatsApp.</span></p></li>
+      <li><span class="n"><span lang="mr">२</span><span lang="en">2</span></span><h3><span lang="mr">तज्ज्ञ मूल्यमापन</span><span lang="en">Expert assessment</span></h3><p><span lang="mr">डॉक्टर व समुपदेशक आरोग्याचे सविस्तर मूल्यमापन करतात.</span><span lang="en">A doctor and counsellor carry out a full assessment.</span></p></li>
+      <li><span class="n"><span lang="mr">३</span><span lang="en">3</span></span><h3><span lang="mr">सुरक्षित प्रवेश</span><span lang="en">Safe admission</span></h3><p><span lang="mr">कुटुंबासोबत ठरवलेल्या दिवशी सन्मानाने प्रवेश.</span><span lang="en">A respectful admission on a day agreed with the family.</span></p></li>
+      <li><span class="n"><span lang="mr">४</span><span lang="en">4</span></span><h3><span lang="mr">उपचार व पाठपुरावा</span><span lang="en">Treatment &amp; follow-up</span></h3><p><span lang="mr">उपचार कार्यक्रम आणि घरी परतल्यानंतरही नियमित संपर्क.</span><span lang="en">The programme itself, then regular contact after going home.</span></p></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:32px}
+@media (max-width:820px){.team{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.team{grid-template-columns:1fr}}
+.portrait{position:relative;aspect-ratio:4/5;border-radius:6px;overflow:hidden;background:#E9E5DD;border:1px solid var(--line);margin-bottom:14px}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+.portrait svg{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:72%;height:auto}
+.team h3{margin:0;font-size:21px}
+.role{margin:2px 0 6px;color:var(--sage);font-size:15px;font-weight:600}
+.team p.d{margin:0;color:var(--muted);font-size:15px}
+</style>
+<section class="sec" id="team" style="background:var(--surface)">
+  <div class="wrap">
+    <p class="kicker"><span lang="mr">आमची टीम</span><span lang="en">Our team</span></p>
+    <h2 class="h2"><span lang="mr">अनुभवी आणि आपुलकीने काम करणारे तज्ज्ञ</span><span lang="en">Experienced specialists who work with warmth</span></h2>
+    <div class="team">
+      <div>
+        <div class="portrait"><img src="team-1.jpg" alt="" onerror="this.remove()"><svg viewBox="0 0 200 220" aria-hidden="true"><circle cx="100" cy="70" r="42" fill="#CFC8BB"/><path d="M20 220c0-55 36-90 80-90s80 35 80 90z" fill="#CFC8BB"/></svg></div>
+        <h3><span lang="mr">डॉ. [नाव]</span><span lang="en">Dr. [Name]</span></h3>
+        <p class="role"><span lang="mr">मानसोपचारतज्ज्ञ</span><span lang="en">Psychiatrist</span></p>
+        <p class="d"><span lang="mr">उपचार योजना, औषधोपचार आणि वैद्यकीय देखरेख.</span><span lang="en">Treatment planning, medication and medical oversight.</span></p>
+      </div>
+      <div>
+        <div class="portrait"><img src="team-2.jpg" alt="" onerror="this.remove()"><svg viewBox="0 0 200 220" aria-hidden="true"><circle cx="100" cy="70" r="42" fill="#CFC8BB"/><path d="M20 220c0-55 36-90 80-90s80 35 80 90z" fill="#CFC8BB"/></svg></div>
+        <h3><span lang="mr">[नाव]</span><span lang="en">[Name]</span></h3>
+        <p class="role"><span lang="mr">क्लिनिकल सायकॉलॉजिस्ट</span><span lang="en">Clinical psychologist</span></p>
+        <p class="d"><span lang="mr">वैयक्तिक व गट थेरपी सत्रे.</span><span lang="en">Individual and group therapy.</span></p>
+      </div>
+      <div>
+        <div class="portrait"><img src="team-3.jpg" alt="" onerror="this.remove()"><svg viewBox="0 0 200 220" aria-hidden="true"><circle cx="100" cy="70" r="42" fill="#CFC8BB"/><path d="M20 220c0-55 36-90 80-90s80 35 80 90z" fill="#CFC8BB"/></svg></div>
+        <h3><span lang="mr">[नाव]</span><span lang="en">[Name]</span></h3>
+        <p class="role"><span lang="mr">कौटुंबिक समुपदेशक</span><span lang="en">Family counsellor</span></p>
+        <p class="d"><span lang="mr">कुटुंबासाठी मार्गदर्शन आणि घरी परतल्यानंतरचा पाठपुरावा.</span><span lang="en">Family guidance and follow-up after returning home.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.faq{margin-top:26px;border-top:1px solid var(--line);max-width:820px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:19px 40px 19px 0;position:relative;font-size:19px;color:var(--ink)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:6px;top:15px;font-size:24px;color:var(--cta);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq summary:focus-visible{outline:2px solid var(--sage);outline-offset:2px}
+.faq .ans{margin:0 0 20px;color:var(--muted);max-width:42em}
+</style>
+<section class="sec" id="faq">
+  <div class="wrap">
+    <p class="kicker"><span lang="mr">नेहमी विचारले जाणारे प्रश्न</span><span lang="en">Frequently asked questions</span></p>
+    <h2 class="h2"><span lang="mr">तुमच्या मनातील काही प्रश्न</span><span lang="en">A few questions you may have</span></h2>
+    <div class="faq">
+      <details open>
+        <summary class="head"><span lang="mr">माझी माहिती गोपनीय राहील का?</span><span lang="en">Will my information stay confidential?</span></summary>
+        <p class="ans"><span lang="mr">हो. तुमची माहिती फक्त तुमच्या उपचार टीमपर्यंत मर्यादित राहते आणि तुमच्या लेखी परवानगीशिवाय कोणालाही दिली जात नाही. फोनवर संस्थेचे नाव न सांगण्याची विनंतीही तुम्ही करू शकता.</span><span lang="en">Yes. Your details stay with your care team and are not shared with anyone without your written consent. You can also ask us not to mention the centre’s name when we call.</span></p>
+      </details>
+      <details>
+        <summary class="head"><span lang="mr">भेटीच्या वेळा काय आहेत?</span><span lang="en">What are the visiting hours?</span></summary>
+        <p class="ans"><span lang="mr">कुटुंबीय सकाळी ९:०० ते दुपारी १:०० आणि दुपारी ४:०० ते रात्री १०:०० या वेळेत भेटू शकतात. पहिल्या भेटीसाठी आधी फोन करून वेळ ठरवावी.</span><span lang="en">Families can visit from 9:00 AM to 1:00 PM and from 4:00 PM to 10:00 PM. Please call ahead to arrange your first visit.</span></p>
+      </details>
+      <details>
+        <summary class="head"><span lang="mr">निवासी उपचार किती दिवस चालतात?</span><span lang="en">How long is the residential programme?</span></summary>
+        <p class="ans"><span lang="mr">साधारणपणे ३० ते ९० दिवस. नेमका कालावधी डॉक्टरांच्या मूल्यमापनानुसार आणि व्यक्तीच्या प्रगतीनुसार ठरतो.</span><span lang="en">Usually 30 to 90 days. The exact length depends on the doctor’s assessment and each person’s progress.</span></p>
+      </details>
+      <details>
+        <summary class="head"><span lang="mr">प्रवेश कसा घ्यायचा?</span><span lang="en">How does admission work?</span></summary>
+        <p class="ans"><span lang="mr">आधी फोन किंवा WhatsApp वर गोपनीय चर्चा होते. त्यानंतर तज्ज्ञ मूल्यमापन होते आणि कुटुंबासोबत ठरवलेल्या दिवशी प्रवेश दिला जातो.</span><span lang="en">It starts with a confidential call or WhatsApp chat, followed by an expert assessment. Admission then happens on a day agreed with the family.</span></p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<style>
+.two{display:grid;gap:40px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));align-items:start}
+.mapbox{position:relative;aspect-ratio:16/10;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--surface)}
+.mapbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:1}
+.info dt{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--cta);font-weight:600;margin-top:18px}
+.info dd{margin:4px 0 0}
+</style>
+<section class="sec" id="contact" style="background:var(--surface)">
+  <div class="wrap two">
+    <div>
+      <p class="kicker"><span lang="mr">संपर्क</span><span lang="en">Contact</span></p>
+      <h2 class="h2"><span lang="mr">वाल्हेकरवाडीतील आमचे केंद्र</span><span lang="en">Our centre in Walhekarwadi</span></h2>
+      <dl class="info" style="margin:0">
+        <dt><span lang="mr">पत्ता</span><span lang="en">Address</span></dt>
+        <dd><span lang="mr">गुरुद्वारा चौक, मोनी बाबा आश्रम रोड, वाल्हेकरवाडी, पुणे, महाराष्ट्र</span><span lang="en">Gurudwara Chowk, Moni Baba Ashram Road, Walhekarwadi, Pune, Maharashtra</span></dd>
+        <dt><span lang="mr">फोन व WhatsApp</span><span lang="en">Phone &amp; WhatsApp</span></dt>
+        <dd><a class="tel" href="tel:+918983371213">+91 89833 71213</a></dd>
+        <dt><span lang="mr">भेटीची वेळ</span><span lang="en">Visiting hours</span></dt>
+        <dd><span lang="mr">सकाळी ९:०० ते दुपारी १:०० | दुपारी ४:०० ते रात्री १०:००</span><span lang="en">Morning 9:00 AM – 1:00 PM | Afternoon 4:00 PM – 10:00 PM</span></dd>
+      </dl>
+      <a class="btn btn-line" href="https://maps.app.goo.gl/ArHqXxwdWZ9MbLej7?g_st=ac" target="_blank" rel="noopener" style="margin-top:24px"><span lang="mr">Google Maps वर दिशा पहा</span><span lang="en">Get directions on Google Maps</span></a>
+    </div>
+    <div class="mapbox">
+      <iframe title="Google Maps: Gurudwara Chowk, Walhekarwadi, Pune" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Gurudwara%20Chowk%2C%20Moni%20Baba%20Ashram%20Road%2C%20Walhekarwadi%2C%20Pune&amp;z=15&amp;output=embed"></iframe>
+      <a href="https://maps.app.goo.gl/ArHqXxwdWZ9MbLej7?g_st=ac" target="_blank" rel="noopener" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;color:var(--sage);text-decoration:none;font-weight:600"><span lang="mr">नकाशा उघडण्यासाठी येथे टॅप करा</span><span lang="en">Tap to open the map</span></a>
+    </div>
+  </div>
+</section>
+
+<style>
+.form{display:grid;gap:16px}
+.form .row2{display:grid;gap:16px;grid-template-columns:1fr 1fr}
+@media (max-width:560px){.form .row2{grid-template-columns:1fr}}
+.form label.f{display:block;font-size:14px;color:var(--muted);margin-bottom:5px;font-weight:500}
+.form input[type=text],.form input[type=tel],.form select,.form textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--white);border:1px solid var(--line);border-radius:6px;padding:11px 12px}
+.form input:focus,.form select:focus,.form textarea:focus{outline:2px solid var(--sage);outline-offset:1px;border-color:var(--sage)}
+.form input[type=tel]{font-family:"Red Hat Mono",ui-monospace,monospace;font-variant-numeric:tabular-nums}
+.chk{display:flex;gap:12px;align-items:flex-start;font-size:15.5px;cursor:pointer}
+.chk input{-webkit-appearance:none;appearance:none;flex:none;width:20px;height:20px;margin:4px 0 0;border:1.5px solid var(--sage);border-radius:3px;background:var(--white);display:grid;place-content:center;cursor:pointer}
+.chk input::before{content:"";width:11px;height:6px;border-left:2px solid #FFFFFF;border-bottom:2px solid #FFFFFF;transform:rotate(-45deg) translate(1px,-1px);opacity:0}
+.chk input:checked{background:var(--sage)}
+.chk input:checked::before{opacity:1}
+.chk input:focus-visible{outline:2px solid var(--sage);outline-offset:2px}
+.status{margin:0;font-size:15px;padding:12px 14px;border-radius:6px;border:1px solid var(--line);display:none}
+.status[data-state]{display:block}
+.status[data-state="loading"]{color:var(--muted)}
+.status[data-state="success"]{color:var(--sage);border-color:var(--sage);background:#EEF3EF}
+.status[data-state="error"]{color:#8E3A20;border-color:var(--cta);background:#FBF1EC}
+.err{display:block;color:#8E3A20;font-size:13.5px;margin-top:4px;min-height:0}
+</style>
+<section class="sec" id="inquiry">
+  <div class="wrap two">
+    <div>
+      <p class="kicker"><span lang="mr">गोपनीय कॉलबॅक</span><span lang="en">Confidential callback</span></p>
+      <h2 class="h2"><span lang="mr">तुम्ही फक्त नाव आणि नंबर द्या. बाकी आम्ही हळुवारपणे विचारू.</span><span lang="en">Just leave a name and number. We will gently take it from there.</span></h2>
+      <p class="lead" style="margin-bottom:18px"><span lang="mr">आमचे समुपदेशक तुम्ही निवडलेल्या वेळी फोन करतील. फोनवर संस्थेचे नाव सांगायचे नसेल, तर तसे नमूद करा.</span><span lang="en">A counsellor will call at the time you choose. If you would rather we not mention our name on the call, just tick the box.</span></p>
+      <p style="margin:0;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);color:var(--muted);font-size:15px"><span lang="mr">तुमची माहिती फक्त आमच्या समुपदेशकांपर्यंत पोहोचते आणि ती कोणासोबतही शेअर केली जात नाही.</span><span lang="en">Your details reach only our counsellors and are never shared with anyone.</span></p>
+    </div>
+    <form class="form" id="cb" novalidate style="border-top:2px solid var(--sage);padding-top:22px">
+      <div>
+        <label class="f" for="f-name"><span lang="mr">नाव (टोपणनाव चालेल)</span><span lang="en">Name (a nickname is fine)</span></label>
+        <input id="f-name" name="name" type="text" required autocomplete="given-name" placeholder="उदा. राहुल" data-ph-mr="उदा. राहुल" data-ph-en="e.g. Rahul">
+        <span class="err" id="e-name" aria-live="polite"></span>
+      </div>
+      <div>
+        <label class="f" for="f-phone"><span lang="mr">मोबाईल नंबर (१० अंकी)</span><span lang="en">Mobile number (10 digits)</span></label>
+        <input id="f-phone" name="phone" type="tel" inputmode="numeric" required maxlength="10" pattern="[6-9][0-9]{9}" autocomplete="tel-national" placeholder="98XXXXXXXX" data-ph-mr="98XXXXXXXX" data-ph-en="98XXXXXXXX">
+        <span class="err" id="e-phone" aria-live="polite"></span>
+      </div>
+      <div class="row2">
+        <div><label class="f" for="f-program"><span lang="mr">कार्यक्रम</span><span lang="en">Programme</span></label>
+          <select id="f-program" name="program">
+            <option value="detox" data-mr="व्यसनमुक्ती आणि डिटॉक्स" data-en="De-addiction &amp; detox">व्यसनमुक्ती आणि डिटॉक्स</option>
+            <option value="mental" data-mr="मानसिक स्वास्थ्य आणि थेरपी" data-en="Mental health &amp; therapy">मानसिक स्वास्थ्य आणि थेरपी</option>
+            <option value="residential" data-mr="निवासी पुनर्वसन" data-en="Residential rehabilitation">निवासी पुनर्वसन</option>
+            <option value="family" data-mr="कौटुंबिक समुपदेशन" data-en="Family counselling">कौटुंबिक समुपदेशन</option>
+            <option value="unsure" data-mr="अजून खात्री नाही" data-en="Not sure yet">अजून खात्री नाही</option>
+          </select></div>
+        <div><label class="f" for="f-rel"><span lang="mr">कोणासाठी?</span><span lang="en">Who is this for?</span></label>
+          <select id="f-rel" name="relationship">
+            <option value="self" data-mr="स्वतःसाठी" data-en="Myself">स्वतःसाठी</option>
+            <option value="spouse" data-mr="पती / पत्नी" data-en="Spouse">पती / पत्नी</option>
+            <option value="child" data-mr="मुलगा / मुलगी" data-en="Son or daughter">मुलगा / मुलगी</option>
+            <option value="parent" data-mr="आई / वडील" data-en="Parent">आई / वडील</option>
+            <option value="other" data-mr="इतर नातेवाईक / मित्र" data-en="Other relative or friend">इतर नातेवाईक / मित्र</option>
+          </select></div>
+      </div>
+      <div><label class="f" for="f-time"><span lang="mr">फोनसाठी सोयीची वेळ</span><span lang="en">Preferred call time</span></label>
+        <select id="f-time" name="call_time">
+          <option value="morning" data-mr="सकाळी ९ ते दुपारी १" data-en="Morning, 9 AM to 1 PM">सकाळी ९ ते दुपारी १</option>
+          <option value="afternoon" data-mr="दुपारी ४ ते संध्याकाळी ७" data-en="Afternoon, 4 PM to 7 PM">दुपारी ४ ते संध्याकाळी ७</option>
+          <option value="evening" data-mr="संध्याकाळी ७ ते रात्री १०" data-en="Evening, 7 PM to 10 PM">संध्याकाळी ७ ते रात्री १०</option>
+          <option value="anytime" data-mr="कधीही" data-en="Any time">कधीही</option>
+        </select></div>
+      <div><label class="f" for="f-note"><span lang="mr">थोडक्यात (ऐच्छिक)</span><span lang="en">Anything you’d like us to know (optional)</span></label>
+        <textarea id="f-note" name="note" rows="3" placeholder="तुम्हाला सांगायचे असल्यास" data-ph-mr="तुम्हाला सांगायचे असल्यास" data-ph-en="Only if you wish"></textarea></div>
+      <label class="chk"><input type="checkbox" name="discreet" value="yes"><span><span lang="mr">फोनवर संस्थेचे नाव सांगू नका</span><span lang="en">Please don’t mention the centre’s name on the call</span></span></label>
+      <div><button class="btn btn-cta" type="submit" id="cb-btn"><span lang="mr">गोपनीय कॉलची वेळ निश्चित करा</span><span lang="en">Schedule a confidential call</span></button></div>
+      <p class="status" id="cb-status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<style>
+.foot{background:var(--sage-deep);color:#D9E2DC;padding:56px 0 40px;font-size:15px}
+.foot a{color:#FFFFFF}
+.foot .cols{display:grid;gap:32px;grid-template-columns:1.3fr 1fr 1fr}
+@media (max-width:820px){.foot .cols{grid-template-columns:1fr}}
+.foot h3{margin:0 0 10px;font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:#FFFFFF;font-family:inherit;font-weight:600}
+.foot .bottom{margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.18);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.logo-full{display:inline-block;background:#FAF8F5;border-radius:6px;padding:10px;margin-bottom:14px;max-width:100%}
+.logo-full img{display:block;height:auto;width:min(300px,100%)}
+.logo-full img+span{display:none}
+.wa-float{position:fixed;right:20px;bottom:20px;width:56px;height:56px;border-radius:50%;background:#2C4C3B;color:#FFFFFF;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(30,36,33,.16);z-index:20}
+.wa-float:hover{background:#1F362A}
+.mbar{display:none}
+@media (max-width:767px){
+  .wa-float{display:none}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);z-index:20}
+  .mbar a{display:flex;align-items:center;justify-content:center;gap:8px;padding:11px;border-radius:6px;font-weight:600;font-size:15.5px;text-decoration:none;color:#FFFFFF}
+  .foot{padding-bottom:110px}
+}
+</style>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <span class="logo-full"><img src="logo-full.png" alt="Sparsh Health and Wellness Foundation" onerror="this.remove()"><span style="display:flex;align-items:center;gap:12px"><span aria-hidden="true" style="width:44px;height:44px;border-radius:50%;border:1px solid #2C4C3B;display:inline-flex;align-items:center;justify-content:center"><span style="width:14px;height:14px;border-radius:50%;background:#2C4C3B"></span></span><span style="line-height:1.3"><span class="head" style="display:block;color:#2C4C3B;font-size:18px">स्पर्श होप अँड वेलनेस फाउंडेशन</span><span style="display:block;color:#545C57;font-size:13px">Sparsh Health and Wellness Foundation</span></span></span></span>
+        <p style="margin:0;max-width:26em">Healing Minds • Overcoming Addiction • Transforming Lives</p>
+      </div>
+      <div>
+        <h3><span lang="mr">संपर्क</span><span lang="en">Contact</span></h3>
+        <p style="margin:0 0 8px"><span lang="mr">२४/७ मदत: </span><span lang="en">24/7 helpline: </span><a class="tel" href="tel:+918983371213">+91 89833 71213</a></p>
+        <p style="margin:0"><span lang="mr">गुरुद्वारा चौक, मोनी बाबा आश्रम रोड, वाल्हेकरवाडी, पुणे, महाराष्ट्र</span><span lang="en">Gurudwara Chowk, Moni Baba Ashram Road, Walhekarwadi, Pune, Maharashtra</span></p>
+      </div>
+      <div>
+        <h3><span lang="mr">भेटीची वेळ</span><span lang="en">Visiting hours</span></h3>
+        <p style="margin:0"><span lang="mr">सकाळी ९:०० ते दुपारी १:००<br>दुपारी ४:०० ते रात्री १०:००</span><span lang="en">Morning 9:00 AM – 1:00 PM<br>Afternoon 4:00 PM – 10:00 PM</span></p>
+      </div>
+    </div>
+    <p style="margin:32px 0 0;padding:14px 16px;border:1px solid rgba(255,255,255,.25);border-radius:6px;color:#FFFFFF"><span lang="mr">संकटाच्या क्षणी त्वरित मदतीसाठी 112 वर फोन करा, किंवा Tele-MANAS हेल्पलाइन 14416 वर संपर्क साधा.</span><span lang="en">In an emergency, call 112, or reach the Tele-MANAS helpline on 14416.</span></p>
+    <div class="bottom">
+      <span><span lang="mr">© २०२६ स्पर्श होप अँड वेलनेस फाउंडेशन</span><span lang="en">© 2026 Sparsh Health and Wellness Foundation</span></span>
+      <span><span lang="mr">स्थापना २०२६ · वाल्हेकरवाडी, पुणे</span><span lang="en">Founded 2026 · Walhekarwadi, Pune</span></span>
+    </div>
+  </div>
+</footer>
+<a class="wa-float wa-link" href="https://wa.me/918983371213" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="#FFFFFF"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>
+</a>
+<nav class="mbar" aria-label="Call or WhatsApp">
+  <a href="tel:+918983371213" style="background:#2C4C3B">
+    <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#FFFFFF" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+    <span lang="mr">कॉल करा</span><span lang="en">Call</span>
+  </a>
+  <a class="wa-link" href="https://wa.me/918983371213" target="_blank" rel="noopener" style="background:#B85D3B">
+    <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="#FFFFFF"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+    <span>WhatsApp</span>
+  </a>
+</nav>
+<script>
+// Paste a Formspree or Web3Forms endpoint here, e.g. "https://formspree.io/f/xxxxxxx".
+// While it is empty, the form opens WhatsApp with the request written out instead.
+var FORM_ENDPOINT = "";
+var WA = "918983371213";
+var T = {
+  mr: {
+    title: "स्पर्श होप अँड वेलनेस फाउंडेशन",
+    wa: "नमस्कार, मला स्पर्श होप अँड वेलनेस फाउंडेशनबद्दल गोपनीय माहिती हवी आहे.",
+    errName: "कृपया नाव किंवा टोपणनाव लिहा.",
+    errPhone: "कृपया ६, ७, ८ किंवा ९ ने सुरू होणारा १० अंकी मोबाईल नंबर लिहा.",
+    loading: "पाठवत आहोत…",
+    success: "धन्यवाद. आमचे समुपदेशक तुम्ही निवडलेल्या वेळी तुम्हाला फोन करतील.",
+    successWa: "तुमची विनंती WhatsApp मध्ये उघडली आहे. तिथे पाठवा दाबा, आम्ही तुम्हाला फोन करू.",
+    error: "विनंती पाठवता आली नाही. कृपया पुन्हा प्रयत्न करा किंवा +91 89833 71213 वर फोन करा.",
+    req: "गोपनीय कॉलबॅक विनंती", name: "नाव", phone: "मोबाईल", program: "कार्यक्रम", rel: "कोणासाठी", time: "वेळ", note: "टीप", discreet: "फोनवर संस्थेचे नाव सांगू नये."
+  },
+  en: {
+    title: "Sparsh Health and Wellness Foundation",
+    wa: "Hello, I would like some confidential information about Sparsh Health and Wellness Foundation.",
+    errName: "Please enter a name or nickname.",
+    errPhone: "Please enter a 10-digit mobile number starting with 6, 7, 8 or 9.",
+    loading: "Sending…",
+    success: "Thank you. A counsellor will call you at the time you chose.",
+    successWa: "Your request is open in WhatsApp. Press send there and we will call you.",
+    error: "We couldn’t send your request. Please try again or call +91 89833 71213.",
+    req: "Confidential callback request", name: "Name", phone: "Mobile", program: "Programme", rel: "For", time: "Call time", note: "Note", discreet: "Please don't mention the centre's name on the call."
+  }
+};
+function lang(){ return document.getElementById("l-en").checked ? "en" : "mr"; }
+function waUrl(text){ return "https://wa.me/" + WA + "?text=" + encodeURIComponent(text); }
+function applyLang(l){
+  var t = T[l];
+  document.documentElement.lang = l;
+  document.title = t.title;
+  document.querySelectorAll("[data-ph-" + l + "]").forEach(function(el){ el.placeholder = el.getAttribute("data-ph-" + l); });
+  document.querySelectorAll("select option[data-mr]").forEach(function(o){ o.textContent = o.getAttribute("data-" + l); });
+  document.querySelectorAll(".wa-link").forEach(function(a){ a.href = waUrl(t.wa); });
+  try { localStorage.setItem("sparsh_lang", l); } catch (e) {}
+}
+(function(){
+  var saved = null;
+  try { saved = localStorage.getItem("sparsh_lang"); } catch (e) {}
+  if (saved === "en") document.getElementById("l-en").checked = true;
+  applyLang(lang());
+  document.getElementById("l-mr").addEventListener("change", function(){ applyLang("mr"); });
+  document.getElementById("l-en").addEventListener("change", function(){ applyLang("en"); });
+})();
+// close mobile drawer after choosing a link
+document.querySelectorAll(".drawer a").forEach(function(a){ a.addEventListener("click", function(){ document.getElementById("nav-open").checked = false; }); });
+// programme links pre-select the form
+document.querySelectorAll("[data-program]").forEach(function(a){
+  a.addEventListener("click", function(e){
+    e.preventDefault();
+    document.getElementById("f-program").value = a.getAttribute("data-program");
+    document.getElementById("inquiry").scrollIntoView({behavior: "smooth", block: "start"});
+    setTimeout(function(){ document.getElementById("f-name").focus({preventScroll: true}); }, 500);
+  });
+});
+// phone field: digits only
+var phone = document.getElementById("f-phone");
+phone.addEventListener("input", function(){ phone.value = phone.value.replace(/\D/g, "").slice(0, 10); });
+var form = document.getElementById("cb"), F = form.elements, statusEl = document.getElementById("cb-status"), btn = document.getElementById("cb-btn");
+function setStatus(state, msg){ if (state) statusEl.setAttribute("data-state", state); else statusEl.removeAttribute("data-state"); statusEl.textContent = msg || ""; }
+function optText(sel){ return sel.options[sel.selectedIndex].text; }
+form.addEventListener("submit", function(e){
+  e.preventDefault();
+  var t = T[lang()], ok = true;
+  var nameEl = F["name"], en = document.getElementById("e-name"), ep = document.getElementById("e-phone");
+  en.textContent = ""; ep.textContent = "";
+  if (!nameEl.value.trim()) { en.textContent = t.errName; ok = false; }
+  if (!/^[6-9][0-9]{9}$/.test(phone.value)) { ep.textContent = t.errPhone; ok = false; }
+  if (!ok) { (nameEl.value.trim() ? phone : nameEl).focus(); return; }
+  var data = {
+    name: nameEl.value.trim(), phone: "+91" + phone.value,
+    program: optText(F["program"]), relationship: optText(F["relationship"]),
+    call_time: optText(F["call_time"]), note: F["note"].value.trim(),
+    discreet: F["discreet"].checked ? "yes" : "no", language: lang()
+  };
+  if (!FORM_ENDPOINT) {
+    var lines = [t.req, t.name + ": " + data.name, t.phone + ": " + data.phone, t.program + ": " + data.program, t.rel + ": " + data.relationship, t.time + ": " + data.call_time];
+    if (data.note) lines.push(t.note + ": " + data.note);
+    if (F["discreet"].checked) lines.push(t.discreet);
+    window.open(waUrl(lines.join("\n")), "_blank", "noopener");
+    setStatus("success", t.successWa);
+    return;
+  }
+  btn.disabled = true; setStatus("loading", t.loading);
+  fetch(FORM_ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(data) })
+    .then(function(r){ if (!r.ok) throw new Error(r.status); setStatus("success", t.success); form.reset(); applyLang(lang()); })
+    .catch(function(){ setStatus("error", t.error); })
+    .finally(function(){ btn.disabled = false; });
+});
+</script>
+</body>
+</html>
